@@ -348,6 +348,8 @@ ip-cidr, 182.61.194.7/32, reject   #知乎相关
 
 ######################内🚩
 #⬇️iii
+host, adm3.autoimg.cn, reject
+host, adproxy.autohome.com.cn, reject
 host, hi2345.icu, reject
 host-suffix, jzzfih.cn, reject
 host, bridgeads.massx.com, reject
