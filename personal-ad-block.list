@@ -11,11 +11,11 @@ host-wildcard, *.adx.*, reject
 #qq⬇️
 host, tmfmazu.m.qq.com, reject
 host, monitor.l.qq.com, reject
-host, rumt-zh.com, reject    #前端性能监控
+host, rumt-zh.com, reject
 host, pgdt.gtimg.cn, reject
 host, rmonitor.qq.com, reject
-host-suffix, beacon.qq.com, reject    #用户数据隐私上传
-host-suffix, file.myqcloud.com, reject   #确定含有广告，未知是否有其他影响
+host-suffix, beacon.qq.com, reject
+host-suffix, file.myqcloud.com, reject
 host, adsmind.gdtimg.com, reject
 host-suffix, gdt.qq.com, reject
 host-suffix, e.qq.com, reject
@@ -29,10 +29,10 @@ host-suffix, ugdtimg.com, reject
 host, btrace.qq.com, reject
 host, api.prize.qq.com, reject
 host, oth.eve.mdt.qq.com, reject    #第三方有关
-host, ugchsy.gtimg.com, reject   #广告
-host, ugchwy.gtimg.com, reject   #广告
-host-suffix, ssp.qq.com, reject   #可能和app打开监控有关
-host, wa.gtimg.com, reject   #广告
+host, ugchsy.gtimg.com, reject
+host, ugchwy.gtimg.com, reject
+host-suffix, ssp.qq.com, reject
+host, wa.gtimg.com, reject
 #⬆️
 
 
