@@ -8,7 +8,7 @@ host-wildcard, *.ad.*, reject
 host-wildcard, *.ads.*, reject
 host-wildcard, *.adx.*, reject
 
-#qq⬇️
+# qq⬇️
 host, tmfmazu.m.qq.com, reject
 host, monitor.l.qq.com, reject
 host, rumt-zh.com, reject
@@ -28,15 +28,15 @@ host-suffix, ugdtimg.com, reject
 -host, lbs.map.qq.com, reject
 host, btrace.qq.com, reject
 host, api.prize.qq.com, reject
-host, oth.eve.mdt.qq.com, reject    #第三方有关
+host, oth.eve.mdt.qq.com, reject    # 第三方有关
 host, ugchsy.gtimg.com, reject
 host, ugchwy.gtimg.com, reject
 host-suffix, ssp.qq.com, reject
 host, wa.gtimg.com, reject
-#⬆️
+# ⬆️
 
 
-#kuaishou⬇️
+# kuaishou⬇️
 host, kuaishou.httpdns.pro, reject
 host-suffix, kwaizt.com, reject
 host-suffix, kwaizt.cn, reject
@@ -48,23 +48,23 @@ host, u.kuaishou.com, reject
 host-suffix, adkwai.com, reject
 host-suffix, adbkwai.com, reject
 host-suffix, adukwai.com, reject
-#⬆️
+# ⬆️
 
 
 
-#sina⬇️
+# sina⬇️
 host-suffix, uve.weibo.com, reject
 host-suffix, biz.weibo.com, reject
 host-suffix, im.weibo.cn, reject
 host, adpinpai.video.weibocdn.com, reject
--host, g.us.sinaimg.cn, reject   #会让动图在预览页面不动
+-host, g.us.sinaimg.cn, reject
 host, img.t.sinajs.cn, reject
 host, face.t.sinajs.cn, reject
 host, ad.us.sinaimg.cn, reject
-#⬆️
+# ⬆️
 
 
-#ali⬇️
+# ali⬇️
 
 host, iyes.youku.com, reject
 host-suffix, sealine.youku.com, reject
@@ -155,23 +155,23 @@ host, feedback.uc.cn, reject
 host, access.open.uc.cn, reject
 host, umessage-online-zb.uc.cn, reject
 host, biz.quark.cn, reject
-host, yes-file.quark.cn, reject  #来自uc
-host, image.uczzd.cn, reject   #不明出现在知乎
+host, yes-file.quark.cn, reject
+host, image.uczzd.cn, reject
 host, adtrack.quark.cn, reject 
-host, unet.quark.cn, reject   #不明出现在知乎
+host, unet.quark.cn, reject
 host-suffix, jiguang.cn, reject
 host, gaode-acs.m.taobao.com, reject
 host, metis-er.ele.me, reject
 -host, render-prod-tile.amap.com, reject
 -host, render-prod-backup-tile.amap.com, reject
-#带地址类
+# 带地址类
 host, gnss-eph.oss-cn-hangzhou.aliyuncs.com, reject
 host, wantu-xm4-xianyu-video-hz.oss-cn-hangzhou.aliyuncs.com, reject
-#⬆️
+# ⬆️
 
 
 
-#字节bytedance⬇️
+# 字节bytedance⬇️
 host-suffix, pangolin-dsp-toutiao.com, reject
 host-suffix, pangolin-sdk-toutiao-b.com, reject
 host-suffix, pglstatp-toutiao.com, reject
@@ -189,11 +189,11 @@ host-suffix, volcimagex.net, reject
 
 host, tnc3-alisc1.zijieapi.com, reject
 host, tnc3-aliec2.zijieapi.com, reject
-#⬆️
+# ⬆️
 
 
 
-#mi⬇️
+# mi⬇️
 host, trade-api.retail.mi.com, reject
 host-suffix, trade.m.xiaomiyoupin.com, reject
 host-suffix, pandora.xiaomi.com, reject
@@ -204,38 +204,38 @@ host, tracking.miui.com, reject
 host, shopapi.io.mi.com, reject
 host, api.m.mi.com, reject
 host, a-hl.mi.com, reject
-#⬆️
+# ⬆️
 
 
-#amap⬇️
+# amap⬇️
 host-suffix, optimus-ads.amap.com, reject
 host-suffix, logs.amap.com, reject
 host-suffix, dualstack-logs.amap.com, reject
 host-suffix, ut.amap.com, reject
 host, m5-x.amap.com, reject
--host, dualstack-restios.amap.com, reject   #随下面
--host, restios.amap.com, reject   #误封，导致获取不到位置地理名字
-host, dualstack-arestapi.amap.com, reject   #闲鱼
-#⬆️
+-host, dualstack-restios.amap.com, reject
+-host, restios.amap.com, reject
+host, dualstack-arestapi.amap.com, reject
+# ⬆️
 
 
 
-#jd⬇️
+# jd⬇️
 host, nakedeye.360buyimg.com, reject
 host, apk.360buyimg.com, reject
--host, storage.jd.com, reject   #京东购物车
--host, storage.360buyimg.com, reject   #导致进不了通用设置
+-host, storage.jd.com, reject
+-host, storage.360buyimg.com, reject
 host, homepage-gw.jd.com, reject
 host, second-floor-pro.pf.jd.com, reject
-host, orbit.jd.com, reject   #出现在豆瓣
-host, mapi.m.jd.com, reject   #出现在豆瓣
-host, knicks.jd.com, reject   #出现在豆瓣
+host, orbit.jd.com, reject
+host, mapi.m.jd.com, reject
+host, knicks.jd.com, reject
 host, jpushjd.m.jd.com, reject
 host, mllog.jd.com, reject
 host, dgstatic.jd.com, reject
 host, dg.k.jd.com, reject
-host, tg-img.jd.com, reject   #来自知乎
-host, janapi.jd.com, reject   #uc浏览器的
+host, tg-img.jd.com, reject
+host, janapi.jd.com, reject
 host, img-x.jd.com, reject
 host, dsp-x.jd.com, reject
 host, mim-x.jd.com, reject
@@ -249,10 +249,10 @@ host, jpushsc.m.jd.com, reject
 host, ccc-x.jd.com, reject
 host, wlmonitor.m.jd.com, reject
 host, kepler.jd.com, reject
-host, xlog.jd.com, reject   #来自uc
+host, xlog.jd.com, reject
 host-suffix, jpush.cn, reject
 host, img2.360buyimg.com, reject
--host, api.m.jd.com, reject   #导致分类打不开
+-host, api.m.jd.com, reject
 host, ccfjma.m.jd.com, reject
 host, squnit-api.m.jd.com, reject
 host, blackhole.m.jd.com, reject
@@ -264,7 +264,7 @@ host, dsap.jd.com, reject
 host, heracles.jd.com, reject
 host, mars.jd.com, reject
 host, sdkfp.jd.com, reject
-#⬆️
+# ⬆️
 
 
 
@@ -276,9 +276,9 @@ host, ads-i4.xhscdn.com, reject
 host, ads-i3.xhscdn.com, reject
 host, ads-i2.xhscdn.com, reject
 host, ads-i1.xhscdn.com, reject
-#⬆️
+# ⬆️
 
-#百度⬇️
+# 百度⬇️
 host, gamedelivery.cdn.bcebos.com, reject
 host, tieba-ares.cdn.bcebos.com, reject
 host, pop.pcsnetwork.netdisk.baidu.com, reject
@@ -294,45 +294,45 @@ host-suffix, cdn.yy.com, reject
 host-suffix, yyrisk-httpproxy.yy.com, reject
 host-suffix, union-httpdns.gslb.yy.com, reject
 host, lxcode.bs2cdn.yy.com, reject
-host-suffix, nexusedgeio.com, reject   #百度
-host-suffix, pkoplink.com, reject   #百度
+host-suffix, nexusedgeio.com, reject
+host-suffix, pkoplink.com, reject
 host, imgsys-bj.cdn.bcebos.com, reject
 host, pmp-ad.cdn.bcebos.com, reject
 host, mobads-pre-config.cdn.bcebos.com, reject
 host-suffix, mobads.baidu.com, reject
 host-suffix, pos.baidu.com, reject
 host-suffix, tuisong.baidu.com, reject
-host-suffix, xdplt.com, reject  #百度贴吧
-host-suffix, bigda.com, reject  #百度贴吧
+host-suffix, xdplt.com, reject
+host-suffix, bigda.com, reject
 host, als.baidu.com, reject
 host, miao.baidu.com, reject
 host, feed-image.baidu.com, reject
 host, nadvideo1.baidu.com, reject
-host, nadvideo2.baidu.com, reject   #广告视频，1为添加
+host, nadvideo2.baidu.com, reject
 host, bdbus-turbonet.baidu.com, reject
 host, mobads-logs.baidu.com, reject
-host, afd.baidu.com, reject   #业务安全风控
+host, afd.baidu.com, reject
 host, bgg.baidu.com, reject
 host, ada.baidu.com, reject
 host, ecmb.bdimg.com, reject
 host, pic.rmb.bdstatic.com, reject
-host, ala-rmb-gift.bj.bcebos.com, reject   #贴吧
-host, baidu-rmb-mvideopic-1.cdn.bcebos.com, reject   #贴吧
-host, collector.dcdn.baidu.com, reject   #贴吧
-#⬆️
+host, ala-rmb-gift.bj.bcebos.com, reject
+host, baidu-rmb-mvideopic-1.cdn.bcebos.com, reject
+host, collector.dcdn.baidu.com, reject
+# ⬆️
 
 
-#知乎⬇️
-host, vdn6.vzuu.com, reject   ##疑似开屏下载
-host, vdn3.vzuu.com, reject   #疑似开屏下载
-host, pv.sohu.com, reject   #来自知乎
+# 知乎⬇️
+host, vdn6.vzuu.com, reject
+host, vdn3.vzuu.com, reject
+host, pv.sohu.com, reject
 host, httpdns.zhihu.com, reject
 host, crash2.zhihu.com, reject
 host, zhihu-web-analytics.zhihu.com, reject
 host, httpdns.zhihu.com, reject
-host-suffix, trust-provider.cn, reject   #知乎中出现
-host-suffix, gridsumdissector.com, reject   #广告商
-host, zhstatic.zhihu.com, reject   #确定包含brand_ad
+host-suffix, trust-provider.cn, reject
+host-suffix, gridsumdissector.com, reject
+host, zhstatic.zhihu.com, reject
 host, datahub.zhihu.com, reject
 host, m-cloud.zhihu.com, reject
 host, apm.zhihu.com, reject
@@ -341,13 +341,13 @@ host, mqtt.zhihu.com, reject
 host, sugar.zhihu.com, reject
 host, duga.zhihu.com, reject
 host, page-modular.zhihu.com, reject
-ip-cidr, 182.61.194.7/32, reject   #知乎相关
+ip-cidr, 182.61.194.7/32, reject
 
 
 
 
-######################内🚩
-#⬇️iii
+# 内🚩
+# ⬇️iii
 host, adm3.autoimg.cn, reject
 host, adproxy.autohome.com.cn, reject
 host, hi2345.icu, reject
@@ -362,18 +362,18 @@ host-suffix, laiyagushi.com, reject
 host-suffix, dbankcdn.cn, reject
 host, bj.openstorage.cn, reject
 host, ssp.iytcdn.com, reject
-host-suffix, yourongsj.com, reject   #ads-track
+host-suffix, yourongsj.com, reject
 host-suffix, fancyapi.com, reject
 host-suffix, funmob.cn, reject
 host-suffix, queachycorer.com, reject
 host-suffix, 6888.site, reject
-host-suffix, ctrmi.cn, reject   #央视市场研究m.出现在知乎
+host-suffix, ctrmi.cn, reject
 host-suffix, zztfly.com, reject
 host-suffix, qiezibenpao.com, reject
-host-suffix, in-neo.cn, reject   #广告服务商，名字叫尼洱，未加com
-host-suffix, bridgeoos.com, reject   #网易邮箱
-host-suffix, jlgxmob.com, reject   #网易云，前缀adx-hs
-host-suffix, adxvip.com, reject    #出现在网易云
+host-suffix, in-neo.cn, reject
+host-suffix, bridgeoos.com, reject
+host-suffix, jlgxmob.com, reject
+host-suffix, adxvip.com, reject
 host, mail-activity.nosdn.127.net, reject
 host, clientlogsf.music.163.com, reject
 host, iadmatapk.nosdn.127.net, reject
@@ -383,8 +383,8 @@ host, open.e.189.cn, reject
 host, iadmusicmat.music.126.net, reject
 host, iadmusicmatvideo.music.126.net, reject
 host-suffix, nos-jd.163yun.com, reject
-host, fm.missevan.com, reject   #猫耳
-host, app.missevan.com, reject   #猫耳
+host, fm.missevan.com, reject
+host, app.missevan.com, reject
 host-suffix, shuzilm.cn, reject
 host-suffix, fenqile.com, reject
 host-suffix, beizi.biz, reject
@@ -402,8 +402,8 @@ host-suffix, getui.com, reject
 host-suffix, getui.net, reject
 host-suffix, gepush.com, reject
 host, static.eudic.net, reject
-host-suffix, mentamob.com, reject   #广告平台
-host-suffix, ipinyou.com, reject   #品友平台，出现在知乎
+host-suffix, mentamob.com, reject
+host-suffix, ipinyou.com, reject
 host-suffix, sdk.open.talk.igexin.com, reject
 host-suffix, miaozhen.com, reject
 host-suffix, adui.tg.meitu.com, reject
@@ -424,7 +424,7 @@ host-suffix, edge.biliapi.net, reject
 host-suffix, biligame.net, reject
 host-suffix, reachmax.cn, reject
 host, cda.lilisi.com, reject
-host-suffix, ndcjl.com, reject   #豆瓣广告（v66-ad.*）
+host-suffix, ndcjl.com, reject
 host, api.douban.com, reject
 host-suffix, cmpassport.com, reject
 host, gallery.fbcontent.cn, reject
@@ -445,12 +445,10 @@ host-suffix, vlion.cn, reject
 host, sales-expedite-ga.midea.com, reject
 host-suffix, voiceads.cn, reject
 
-#
 
 
-
-#######################外🇺🇳
-#⬇️ooo
+# 外🇺🇳
+# ⬇️ooo
 host-suffix, juneworewyjyna.com, reject
 host-suffix, wakuhyfeserucu.com, reject
 host-suffix, modusygunaciro.com, reject
@@ -604,8 +602,6 @@ host, adsession.exacdn.com, reject
 host-suffix, c4s-rd.services, reject
 host-suffix, snaptrckr.fun, reject
 host-suffix, javhdhello.com, reject
-
-
 
 
 
