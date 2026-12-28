@@ -1,3 +1,5 @@
+host-suffix, jsdelivr.net, proxy
+
 host-suffix, bilibili.com, direct
 host-suffix, biliapi.com, direct
 host-suffix, bilivideo.com, direct
