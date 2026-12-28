@@ -547,7 +547,6 @@ host-suffix, rmhfrtnd.com, reject
 host-suffix, myavlive.com, reject
 host-suffix, ads.mozilla.org, reject
 host-suffix, cambaddies.com, reject
-host-suffix, jsdelivr.com, reject
 host-suffix, magsrv.com, reject
 host-suffix, pemsrv.com, reject
 host-suffix, reebr.com, reject
@@ -560,7 +559,6 @@ host-suffix, taiteemozathou.com, reject
 host-suffix, daimophoogree.net, reject
 host-suffix, yofijoy.com, reject
 host-suffix, rtbasia.com, reject
-host-suffix, jsdelivr.net, reject
 host-suffix, eunow4u.com, reject
 host-suffix, sunnycloudstone.com, reject
 host-suffix, plyr.io, reject
