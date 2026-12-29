@@ -221,6 +221,9 @@ host, dualstack-arestapi.amap.com, reject
 
 
 # jd⬇️
+host-suffix, jdcloud-oss.com, reject
+host-suffix, qchannel01.cn, reject
+host, discover.300hu.com, reject
 host, nakedeye.360buyimg.com, reject
 host, apk.360buyimg.com, reject
 -host, storage.jd.com, reject
@@ -348,6 +351,7 @@ ip-cidr, 182.61.194.7/32, reject
 
 # 内🚩
 # ⬇️iii
+host, chat-platform-open.kakamobi.cn, reject
 host, adm3.autoimg.cn, reject
 host, adproxy.autohome.com.cn, reject
 host, hi2345.icu, reject
