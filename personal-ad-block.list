@@ -198,7 +198,6 @@ host, trade-api.retail.mi.com, reject
 host-suffix, trade.m.xiaomiyoupin.com, reject
 host-suffix, pandora.xiaomi.com, reject
 host-suffix, chat.xiaomi.net, reject
-host-suffix, v.mitvos.com, reject
 host, tracking.intl.miui.com, reject
 host, tracking.miui.com, reject
 host, shopapi.io.mi.com, reject
