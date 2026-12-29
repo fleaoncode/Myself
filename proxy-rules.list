@@ -58,5 +58,6 @@ host-suffix, ipip.net, reject
 host-suffix, itdog.cn, proxy  
 
 host-suffix, xinmeitulu.com, proxy
+host-suffix, mypikpak.com, proxy
 
 
