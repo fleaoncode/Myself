@@ -65,7 +65,6 @@ host, ad.us.sinaimg.cn, reject
 
 
 # ali⬇️
-
 host, iyes.youku.com, reject
 host-suffix, sealine.youku.com, reject
 host-suffix, atm.youku.com, reject
@@ -112,6 +111,7 @@ host, heic.alicdn.com, reject
 host, baichuan-sdk.alicdn.com, reject
 host, nbsdk-baichuan.alicdn.com, reject
 host, slsrole.alicdn.com, reject
+host, mgwapi-tb.alipay.com, reject
 host, loggw.alipay.com, reject
 host, adgw.alipay.com, reject
 host, amdc-sibling.alipay.com, reject
@@ -449,6 +449,11 @@ host-suffix, voiceads.cn, reject
 
 # 外🇺🇳
 # ⬇️ooo
+host-suffix, medialhot.shop, reject
+host-suffix, trk2afse.com, reject
+host-suffix, mulewosizeseha.com, reject
+host-suffix, pobeer.com, reject
+host-suffix, gogukypynijoxy.com, reject
 host-suffix, juneworewyjyna.com, reject
 host-suffix, wakuhyfeserucu.com, reject
 host-suffix, modusygunaciro.com, reject
