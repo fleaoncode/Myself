@@ -172,6 +172,14 @@ host, wantu-xm4-xianyu-video-hz.oss-cn-hangzhou.aliyuncs.com, reject
 
 
 # 字节bytedance⬇️
+host-suffix, ydycdn.cn, reject
+host, webcast5-open-lf.douyin.com, reject
+host, webcast5-open-hl.douyin.com, reject
+host, content-open.douyin.com, reject
+host, v26-dcar-ad.dcarvod.com, reject
+host, v11-dcar-ad.dcarvod.com, reject
+host, mkt-advertisement.tuhu.cn, reject
+
 host-suffix, pangolin-dsp-toutiao.com, reject
 host-suffix, pangolin-sdk-toutiao-b.com, reject
 host-suffix, pglstatp-toutiao.com, reject
